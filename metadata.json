@@ -1,0 +1,6 @@
+{
+  "name": "Pendulum Escape — G0401",
+  "description": "A 2D dark-fantasy sci-fi physics platformer where an adventurer escapes ancient subterranean ruins by swinging from energy pendulums.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
